@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "instances": [
     {
       "url": "https://safereddit.com",
@@ -15,7 +15,13 @@
     {
       "url": "https://redlib.r4fo.com",
       "country": "DE",
-      "version": "v2026.1123.1",
+      "version": "v2026.1210.1",
+      "cloudflare": true
+    },
+    {
+      "url": "https://redlib.cow.rip",
+      "country": "IN",
+      "version": "v0.69.0",
       "cloudflare": true
     },
     {
