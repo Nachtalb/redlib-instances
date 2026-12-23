@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "instances": [
     {
       "url": "https://redlib.catsarch.com",
@@ -10,6 +10,12 @@
       "url": "https://redlib.r4fo.com",
       "country": "DE",
       "version": "v2026.1210.1",
+      "cloudflare": true
+    },
+    {
+      "url": "https://redlib.cow.rip",
+      "country": "IN",
+      "version": "v0.69.0",
       "cloudflare": true
     },
     {
